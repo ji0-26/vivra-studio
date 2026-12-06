@@ -1,0 +1,82 @@
+<!doctype html><html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>VIVRA — Official Store | A New Form of Life</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script></head><body>
+<!-- 공통 헤더: sticky, Flexbox, Grid -->
+<header class="header"><nav class="header__nav"><a href="#about">About us</a><a href="#anima" class="anima-wordmark">ANIMA</a></nav><a class="header__logo" href="#home">VIVRA</a><div class="header__tools"><button id="search" aria-label="검색"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg></button><button id="bag" aria-label="장바구니"><svg viewBox="0 0 24 24"><path d="M5 8h14l1 13H4z M9 9V6a3 3 0 0 1 6 0v3"/></svg><span id="count">0</span></button></div></header>
+<!-- 홍보 포스터: 처음에는 화면 하단, 스크롤 시 헤더 아래에 고정 -->
+<aside class="promo" id="promo" aria-label="Anima 컬렉션 홍보">
+  <button class="promo__close" id="promoClose" aria-label="홍보 창 닫기">×</button>
+  <a class="promo__link" href="#product">
+    <img src="images/model-1.jpg" alt="Anima를 착용한 모델의 캠페인 사진">
+    <div class="promo__copy"><span class="promo__eyebrow">VIVRA / COLLECTION 01</span><span class="promo__title anima-wordmark">ANIMA</span><span class="promo__cta">Discover ↗</span></div>
+  </a>
+</aside>
+<main id="homeView"><section class="hero"><img data-img="hero" alt="실버 Anima 고글을 착용한 모델"><h1 class="hero__wordmark">VIVRA</h1><div class="hero__caption"><span>VIVRA / COLLECTION 01</span><span>THE FORM OF LIFE</span></div></section><section class="intro" id="about">
+  <p class="eyebrow">ABOUT US</p>
+  <h2>Where Life Takes Form.</h2>
+  <p class="intro__subtitle">생명이 형태를 이루는 순간.</p>
+  <div class="intro__body">
+    <p>VIVRA는 생명의 탄생과 피어남에서 영감을 받아 생동감을 새로운 조형 언어로 풀어내는 디자인 브랜드입니다.</p>
+    <p>작은 생명이 움트고, 성장하며, 세상으로 뻗어 나가는 과정 속에서 우리는 끊임없이 변화하고 확장하는 생명의 에너지를 발견합니다.</p>
+    <p>VIVRA는 이러한 자연의 유기적인 흐름을 메탈을 비롯한 인공적인 소재로 재해석합니다. 차갑고 단단한 물성에 유연한 곡선과 역동적인 구조를 더하며, 자연과 인공, 생명과 무생물의 경계를 탐구합니다.</p>
+    <p>자연의 원초적인 생명력과 미래적인 조형 감각이 교차하는 지점에서, VIVRA는 기존의 형태에 얽매이지 않는 새로운 오브제를 제안합니다.</p>
+    <p>우리는 단순히 형태를 만드는 것을 넘어, 정적인 물질 속에서도 살아 숨 쉬는 듯한 감각을 전달하고자 합니다.</p>
+  </div>
+  <p class="intro__signature"><strong>VIVRA — A New Form of Life.</strong></p>
+</section><section class="collection" id="anima"><div class="collection__heading"><span>01 / EYEWEAR</span><span>THE ANIMA COLLECTION</span></div><a class="banner" href="#product"><div class="banner__copy"><p class="eyebrow">OBJECT 001 / SILVER</p><h2 class="anima-wordmark">ANIMA</h2><p>Where metal comes to life.</p><span class="banner__link">Discover Anima ↗</span></div><div class="banner__slides"><img data-img="anima-1" class="is-active" alt="고글 정면"><img data-img="anima-2" alt="프레임 근접"><img data-img="anima-3" alt="고글 측면"><img data-img="anima-4" alt="다리 디테일"></div></a><div class="collection__controls"><span id="number">01 / 04</span><div id="dots"></div><button id="pause">Ⅱ Pause</button></div></section></main>
+<!-- 구매 화면: 홈과 별개로 표시되는 라우트 -->
+<main id="productView" hidden><div class="shop"><div class="shop__gallery"><a id="largeLink" class="shop__image-link" href="images/anima-1.jpg" target="_blank" rel="noopener" aria-label="선택한 제품 사진 원본 보기"><img id="large" data-img="anima-1" alt="Anima 제품 정면"></a><div id="thumbs" class="shop__thumbs"></div></div><article class="shop__info"><a href="#anima" class="eyebrow">← COLLECTION</a><p class="eyebrow">VIVRA / OBJECT 001</p><h1 class="anima-wordmark">ANIMA</h1><p id="price" class="shop__price">₩79,000</p><p>Silver · Sculptural eyewear</p><p class="shop__swatch"><span></span> Silver</p><label for="qty">수량</label><select id="qty"><option>1</option><option>2</option><option>3</option></select><button class="action" id="add">장바구니 담기</button><button class="action action--light" id="buy">구매하기</button><p id="notice" role="status"></p><div id="specs" aria-live="polite"></div><details><summary>배송 및 교환</summary><p>가상 스토어의 예시 정책입니다. 실제 배송 및 결제는 진행되지 않습니다.</p></details></article></div><!-- 캠페인 룩북: 원본 비율을 유지한 모델 사진 6장 -->
+<!-- 실물 디테일: 제품 사진을 모델 화보보다 먼저 배치하고 원본 비율 유지 -->
+<section class="product-detail" aria-labelledby="detail-title">
+  <div class="product-detail__heading"><p class="eyebrow">OBJECT 001 / SILVER</p><h2 id="detail-title">Anatomy of <span class="anima-wordmark">ANIMA</span></h2><p>생명의 흐름을 담은 금속의 구조.</p></div>
+  <figure class="product-detail__front"><a href="images/anima-1.jpg" target="_blank" rel="noopener"><img src="images/anima-1.jpg" alt="Anima 실물 정면 전체 형태" loading="lazy"></a><figcaption><span>01 / FRONT VIEW</span><span>중심에서 펼쳐지는 유기적 형태</span></figcaption></figure>
+  <div class="product-detail__grid">
+    <figure><a href="images/anima-2.jpg" target="_blank" rel="noopener"><img src="images/anima-2.jpg" alt="플랫 와이어와 코일의 근접 디테일" loading="lazy"></a><figcaption><span>02 / ORGANIC LAYERS</span><span>겹겹이 펼쳐지는 금속의 곡선</span></figcaption></figure>
+    <figure><a href="images/anima-3.jpg" target="_blank" rel="noopener"><img src="images/anima-3.jpg" alt="Anima 실물 측면과 입체 구조" loading="lazy"></a><figcaption><span>03 / STRUCTURE</span><span>공간을 이루는 입체적인 레이어</span></figcaption></figure>
+  </div>
+  <figure class="product-detail__last"><a href="images/anima-4.jpg" target="_blank" rel="noopener"><img src="images/anima-4.jpg" alt="고글 다리의 유연한 곡선과 연결부" loading="lazy"></a><figcaption><span>04 / FLOW</span><span>끝까지 이어지는 섬세한 곡선</span></figcaption></figure>
+  <p class="product-detail__hint">이미지를 클릭하면 원본 사진을 크게 볼 수 있습니다.</p>
+</section>
+<section class="lookbook" aria-labelledby="lookbook-title">
+  <!-- 제품 콘셉트: 아래 문단을 수정하면 상세 소개가 변경됩니다. -->
+  <div class="lookbook__intro">
+    <p class="eyebrow anima-wordmark">ANIMA</p>
+    <h2 id="lookbook-title">Life in Full Bloom.</h2>
+    <p class="anima-concept__subtitle">생명이 피어나는 순간.</p>
+    <div class="anima-concept__body">
+      <p>Anima는 생명이 움트고 피어나는 순간의 역동적인 에너지를 담아낸 VIVRA의 웨어러블 오브젝트입니다.</p>
+      <p>하나의 시작점에서 뻗어 나가는 유기적인 곡선과 겹겹이 쌓이는 레이어는 생명이 점차 성장하고 확장되는 과정을 시각적으로 표현합니다. 서로 다른 흐름을 지닌 곡선들이 유기적으로 연결되며, 끊임없이 움직이고 변화하는 듯한 생동감을 만들어냅니다.</p>
+      <p>차갑고 단단한 메탈 소재에 유연한 조형을 결합하여 물성이 지닌 고정된 이미지를 벗어나고, 자연의 생명력과 미래적인 아름다움이 공존하는 새로운 형태를 구현합니다.</p>
+      <p>빛과 시선의 각도에 따라 달라지는 메탈의 반사와 레이어 사이의 공간은 Anima에 입체적인 깊이와 역동성을 더합니다.</p>
+      <p>Anima는 단순한 고글을 넘어, 생명의 에너지를 신체 위에서 경험할 수 있도록 설계된 웨어러블 오브제이자 VIVRA가 추구하는 생동감을 시각적으로 구현한 디자인입니다.</p>
+    </div>
+  </div>
+  <div class="lookbook__pair"><img src="images/model-1.jpg" alt="Anima 착용 모델 클로즈업" loading="lazy"><img src="images/model-2.jpg" alt="실버 프레임 정면 착용 모습" loading="lazy"></div>
+  <div class="lookbook__caption"><span>ANIMA / 001</span><span>THE FORM OF LIFE</span></div>
+  <div class="lookbook__pair lookbook__pair--street"><img src="images/model-3.jpg" alt="Anima와 화이트 의상의 전신 스타일링" loading="lazy"><img src="images/model-4.jpg" alt="자연광 아래 Anima를 착용한 모델" loading="lazy"></div>
+  <div class="lookbook__pair"><img src="images/model-5.jpg" alt="빛을 반사하는 Anima의 금속 구조" loading="lazy"><img src="images/model-6.jpg" alt="Anima 전신 패션 캠페인" loading="lazy"></div>
+</section></main>
+<!-- 사이트 하단: 브랜드 정보와 고객지원 메뉴 -->
+<footer class="footer" id="footer">
+  <div class="footer__layout">
+    <div class="footer__brand">
+      <a class="footer__logo" href="#home">VIVRA</a>
+      <div class="footer__company">
+        <p>VIVRA (비브라)</p>
+        <p>대표: 박지영</p>
+        <p>서울, 대한민국</p>
+        <p>E-mail: contact@vivra.example</p>
+        <p>Instagram: @vivra.official</p>
+        <p class="footer__note">가상 브랜드 · 디자인 프로젝트</p>
+      </div>
+    </div>
+    <nav class="footer__menus" aria-label="하단 메뉴">
+      <div class="footer__group"><button data-footer="Instagram">Instagram ↗</button><button data-footer="TikTok">TikTok ↗</button><button data-footer="YouTube">YouTube ↗</button></div>
+      <div class="footer__group"><button data-footer="문의하기">문의하기</button><button data-footer="주문 조회">주문 조회</button><button data-footer="배송 조회">배송 조회</button><button data-footer="교환 및 반품">교환 및 반품</button></div>
+      <div class="footer__group"><a href="#about">About us</a><a href="#product" class="anima-wordmark">ANIMA</a><button data-footer="이벤트">이벤트</button></div>
+      <div class="footer__group"><button data-footer="이용약관">이용약관</button><button data-footer="개인정보 처리방침">개인정보 처리방침</button></div>
+    </nav>
+  </div>
+  <div class="footer__bottom"><small>© 2026 VIVRA. All rights reserved.</small><span>A New Form of Life.</span><button class="footer__contact" data-footer="1:1 문의">1:1 문의</button></div>
+</footer>
+<dialog id="footerDialog"><button class="dialog__close" data-close aria-label="닫기">×</button><h2 id="footerDialogTitle"></h2><p id="footerDialogText"></p></dialog>
+<dialog id="searchDialog"><button class="dialog__close" data-close aria-label="닫기">×</button><h2>Search</h2><form id="searchForm"><label for="query">제품 검색</label><input id="query" required placeholder="Anima"><button class="action">검색</button></form><div id="result" role="status"></div></dialog><dialog id="bagDialog"><button class="dialog__close" data-close aria-label="닫기">×</button><h2>Shopping bag</h2><div id="bagContent"></div></dialog>
+</body></html>
